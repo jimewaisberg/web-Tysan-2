@@ -1,0 +1,11 @@
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  position: relative;
+}
+
+main {
+  background: var(--light-gray);
+}

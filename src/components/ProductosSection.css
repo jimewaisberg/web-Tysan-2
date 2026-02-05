@@ -1,0 +1,202 @@
+.productos-section {
+  padding: 60px 20px;
+  background: var(--white);
+}
+
+.productos-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.productos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.productos-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.productos-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--dark-gray);
+}
+
+.productos-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.productos-section .ver-todo-btn {
+  padding: 10px 25px;
+  background: var(--primary-red);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.productos-section .ver-todo-btn:hover {
+  background: var(--dark-red);
+}
+
+.productos-section .arrow-btn {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--orange-accent);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.productos-section .arrow-btn:hover {
+  background: #d04a2a;
+}
+
+.categories-carousel {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.categories-carousel .carousel-arrow {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--medium-gray);
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.categories-carousel .carousel-arrow:hover {
+  color: var(--dark-gray);
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  flex: 1;
+}
+
+.category-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  height: 220px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: scale(1.02);
+}
+
+.category-image {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.category-image .image-placeholder {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.category-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7) 0%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+.category-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.productos-section .carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.productos-section .carousel-dot {
+  width: 25px;
+  height: 6px;
+  border-radius: 3px;
+  background: #ddd;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.productos-section .carousel-dot.active {
+  background: var(--primary-red);
+  width: 35px;
+}
+
+@media (max-width: 900px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .productos-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .productos-buttons {
+    width: 100%;
+  }
+
+  .productos-section .ver-todo-btn {
+    flex: 1;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .categories-carousel .carousel-arrow {
+    display: none;
+  }
+
+  .category-card {
+    height: 180px;
+  }
+}
+

@@ -1,0 +1,333 @@
+.brands-section {
+  padding: 60px 20px;
+  background: var(--white);
+}
+
+.brands-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brands-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.brands-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brands-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--dark-gray);
+}
+
+.brands-subtitle {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--medium-gray);
+}
+
+.brands-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.ver-todo-btn {
+  padding: 10px 25px;
+  background: var(--primary-red);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.ver-todo-btn:hover {
+  background: var(--dark-red);
+}
+
+.arrow-btn {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--orange-accent);
+  color: var(--white);
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.arrow-btn:hover {
+  background: #d04a2a;
+}
+
+.brands-carousel {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.carousel-arrow {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: var(--medium-gray);
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  flex-shrink: 0;
+}
+
+.carousel-arrow:hover {
+  color: var(--dark-gray);
+}
+
+.brands-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.brand-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  min-width: 100px;
+}
+
+.brand-logo {
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #e0e0e0;
+  border-radius: 50%;
+  background: var(--white);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.brand-card:hover .brand-logo {
+  border-color: var(--primary-red);
+  box-shadow: 0 4px 12px rgba(196, 30, 42, 0.15);
+}
+
+.brand-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--medium-gray);
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.carousel-dot {
+  width: 25px;
+  height: 6px;
+  border-radius: 3px;
+  background: #ddd;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+  background: var(--dark-gray);
+  width: 35px;
+}
+
+/* Brand Logo Styles */
+.logo-ariston {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+.ariston-circle {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ariston-text {
+  letter-spacing: 1px;
+  font-size: 9px;
+}
+
+.logo-lg {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lg-circle {
+  width: 35px;
+  height: 35px;
+  border: 2px solid #A50034;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.lg-l {
+  font-size: 14px;
+  font-weight: 700;
+  color: #A50034;
+  position: absolute;
+  left: 8px;
+}
+
+.lg-g {
+  font-size: 10px;
+  font-weight: 700;
+  color: #A50034;
+  position: absolute;
+  right: 6px;
+  top: 5px;
+}
+
+.lg-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: #A50034;
+}
+
+.logo-hp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-hp .hp-circle {
+  width: 45px;
+  height: 45px;
+  border: 2px solid #0096D6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-hp span {
+  font-size: 20px;
+  font-weight: 300;
+  font-style: italic;
+  color: #0096D6;
+}
+
+.logo-nespresso {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-nespresso .nespresso-circle {
+  width: 45px;
+  height: 45px;
+  background: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-nespresso span {
+  font-size: 22px;
+  font-weight: 300;
+  font-style: italic;
+  color: #fff;
+}
+
+.logo-bosch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  background: #fff;
+}
+
+.logo-bosch span {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #e30613;
+}
+
+.logo-samsung {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: #000;
+  border-radius: 50%;
+}
+
+.logo-samsung span {
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .brands-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .brand-card {
+    width: calc(33.33% - 20px);
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brands-header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .brands-buttons {
+    width: 100%;
+  }
+
+  .ver-todo-btn {
+    flex: 1;
+  }
+
+  .brand-card {
+    width: calc(50% - 15px);
+  }
+
+  .carousel-arrow {
+    display: none;
+  }
+}
+
